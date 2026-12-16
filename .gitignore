@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local data and databases
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# dbt generated files and local configuration
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/profiles.yml
+dbt_project/.user.yml
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

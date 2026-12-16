@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: dim_zones
+    columns:
+      - name: location_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_weather_hourly
+    columns:
+      - name: weather_hour
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_trips
+    columns:
+      - name: trip_id
+        tests:
+          - unique
+          - not_null
+      - name: pickup_datetime
+        tests:
+          - not_null
+      - name: total_amount
+        tests:
+          - not_null
